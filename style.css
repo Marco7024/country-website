@@ -8,6 +8,9 @@ nav a{
   width:20%;
   text-align:center;
 }
+nav a{
+  background-color: crimson;
+}
 body{
     background-color: indianred;
 }
