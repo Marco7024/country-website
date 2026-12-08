@@ -1,5 +1,14 @@
-nav{
-  padding:5px
+.container{
+  display:flexbox;
+}
+#banner{
+  justify-content: counten;
+  aligh-item:center;
+}
+
+
+#banner img{
+  flex:1;
 }
 nav a{
   color:black;
