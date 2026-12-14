@@ -1,11 +1,13 @@
 .container{
-  display:flexbox;
-}
-#banner{
-  justify-content: counten;
-  aligh-item:center;
+  display:flex;
+  padding:2px;
 }
 
+.banner{
+  flex:1;
+  margin:20px;
+  border:solid 1px black;
+}
 
 #banner img{
   flex:1;
